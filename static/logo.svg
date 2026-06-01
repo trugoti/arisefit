@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#200D50"/>
+      <stop offset="100%" stop-color="#0A0814"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="lglow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="cg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C4B5FD"/>
+      <stop offset="100%" stop-color="#5B21B6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="200" height="200" rx="36" fill="url(#bg)"/>
+  <rect width="200" height="200" rx="36" fill="none" stroke="#3B1F8C" stroke-width="1.5"/>
+
+  <!-- Crown base -->
+  <rect x="58" y="108" width="84" height="12" rx="3" fill="url(#cg)" filter="url(#glow)"/>
+  <!-- Left spike -->
+  <path d="M58 108 L68 72 L80 95 Z" fill="url(#cg)" filter="url(#glow)"/>
+  <!-- Center spike -->
+  <path d="M78 95 L100 56 L122 95 Z" fill="url(#cg)" filter="url(#glow)"/>
+  <!-- Right spike -->
+  <path d="M120 95 L132 72 L142 108 Z" fill="url(#cg)" filter="url(#glow)"/>
+  <!-- Crown body fill -->
+  <path d="M58 108 L80 95 L120 95 L142 108 Z" fill="#200D50"/>
+
+  <!-- Crown gems -->
+  <circle cx="68"  cy="88" r="5"   fill="#818CF8" filter="url(#glow)"/>
+  <circle cx="100" cy="65" r="6.5" fill="#EF4444" filter="url(#lglow)"/>
+  <circle cx="132" cy="88" r="5"   fill="#818CF8" filter="url(#glow)"/>
+
+  <!-- ARISE text -->
+  <text x="100" y="149" text-anchor="middle"
+        font-family="Georgia,serif" font-size="28" font-weight="900"
+        letter-spacing="5" fill="#A78BFA" filter="url(#glow)">ARISE</text>
+
+  <!-- FIT text -->
+  <text x="100" y="169" text-anchor="middle"
+        font-family="Georgia,serif" font-size="12" font-weight="700"
+        letter-spacing="9" fill="#6D28D9">FIT</text>
+
+  <!-- Decorative line -->
+  <line x1="60" y1="176" x2="140" y2="176" stroke="#3B1F8C" stroke-width="1"/>
+</svg>

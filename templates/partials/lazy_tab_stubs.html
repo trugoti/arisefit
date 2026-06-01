@@ -1,0 +1,16 @@
+{# Placeholders até /partial/tab/* carregar o markup real — reduz o HTML do primeiro GET / #}
+{% for spec in [
+  ("activity", "Atividade"),
+  ("oracle", "Oráculo"),
+  ("wellness", "Wellness"),
+  ("missions", "Missões"),
+  ("ranking", "Ranking"),
+  ("guide", "Guia"),
+] %}
+<div id="tab-{{ spec[0] }}" class="tab-content tab-lazy-stub hidden" style="display:none;flex-direction:column;gap:1rem" data-tab-lazy="{{ spec[0] }}">
+  <div class="sl-card p-8 text-center tab-lazy-msg" style="color:var(--text-muted)">
+    <i class="fas fa-spinner fa-spin" style="font-size:1.75rem"></i>
+    <p class="text-sm" style="margin-top:.75rem">Carregando {{ spec[1] }}…</p>
+  </div>
+</div>
+{% endfor %}

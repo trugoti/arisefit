@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "WebFetch(domain:play.google.com)",
+      "WebFetch(domain:apkpure.com)",
+      "WebFetch(domain:apkcombo.com)",
+      "Bash(python -c \"import sys; [print\\(l.encode\\('ascii','replace'\\).decode\\(\\)\\) for l in sys.stdin]\")",
+      "Bash(\"c:/xampp/mysql/bin/mysql.exe\" -u root -e \"DROP DATABASE IF EXISTS gymbu; CREATE DATABASE gymbu CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;\")",
+      "Bash(\"c:/xampp/mysql/bin/mysql.exe\" -u root -e \"SHOW DATABASES;\")",
+      "Bash(\"c:/xampp/mysql/bin/mysql.exe\" -u root -e \"DROP DATABASE IF EXISTS gymbu; CREATE DATABASE arisefit CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;\")",
+      "PowerShell(\\(Get-Content \"c:\\\\xampp\\\\htdocs\\\\gymbu\\\\templates\\\\index.html\"\\).Count)",
+      "PowerShell(Get-Process -Name \"mysqld\" -ErrorAction SilentlyContinue)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "Read(//c/Users/thiag/**)",
+      "Bash(claude plugin *)",
+      "PowerShell(claude plugin marketplace add JuliusBrussee/caveman 2>&1)",
+      "WebFetch(domain:exrx.net)",
+      "WebSearch"
+    ],
+    "additionalDirectories": [
+      "c:\\xampp\\htdocs\\gymbu"
+    ]
+  }
+}

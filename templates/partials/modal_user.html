@@ -1,0 +1,26 @@
+<!-- ═══ USER MODAL ════════════════════════════════════════════════════════════ -->
+<div id="user-modal" class="fixed inset-0 flex items-center justify-center z-50 p-4"
+     style="background:rgba(0,0,0,.92)">
+  <div class="sl-card-glow p-8 w-full max-w-md">
+    <div class="text-center mb-8">
+      <img src="/static/logo-arise.png" alt="Arise Fit"
+           style="width:150px;height:auto;display:block;margin:0 auto .75rem;
+                  filter:drop-shadow(0 0 2px rgba(255,255,255,.7)) drop-shadow(0 0 12px rgba(30,136,229,.5))"/>
+      <p style="color:var(--text-muted)" class="text-sm mt-1">Inicie seu despertar, Caçador.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:.75rem">
+      <input id="user-name" type="text" placeholder="Nome do Caçador"
+             class="w-full px-4 py-3 rounded-xl text-white text-sm focus:outline-none"
+             style="background:var(--bg-card2);border:1px solid var(--border);color:var(--text)" />
+      <input id="user-email" type="email" placeholder="Email"
+             class="w-full px-4 py-3 rounded-xl text-sm focus:outline-none"
+             style="background:var(--bg-card2);border:1px solid var(--border);color:var(--text)" />
+      <button id="create-user-btn" class="btn-primary w-full text-lg">
+        DESPERTAR <span style="letter-spacing:.1em">⚡</span>
+      </button>
+    </div>
+    <p class="text-center text-xs mt-5" style="color:var(--text-muted)">
+      Mesmo email retoma seu perfil de Caçador.
+    </p>
+  </div>
+</div>

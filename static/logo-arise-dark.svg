@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 260">
+  <defs>
+    <!-- Gradiente azul→roxo do "A" (igual à logo original) -->
+    <linearGradient id="aGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#29B6F6"/>
+      <stop offset="40%"  stop-color="#1E88E5"/>
+      <stop offset="100%" stop-color="#7B1FA2"/>
+    </linearGradient>
+    <!-- Gradiente da chama -->
+    <linearGradient id="flameGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%"   stop-color="#FF6D00"/>
+      <stop offset="60%"  stop-color="#FF3D00"/>
+      <stop offset="100%" stop-color="#FF1744"/>
+    </linearGradient>
+    <!-- Glow azul -->
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="flameGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- ── Letra "A" estilizada com degraus ── -->
+  <!-- Perna esquerda do A (diagonal) -->
+  <path d="M30 155 L75 30 L95 30 L55 155 Z"
+        fill="url(#aGrad)" filter="url(#glow)"/>
+  <!-- Perna direita do A (diagonal, mais estreita — efeito degrau) -->
+  <path d="M145 30 L165 30 L190 155 L170 155 Z"
+        fill="url(#aGrad)" filter="url(#glow)" opacity="0.85"/>
+  <!-- Barra do meio do A (elevada, criando os "degraus") -->
+  <path d="M72 105 L148 105 L148 120 L72 120 Z"
+        fill="url(#aGrad)" filter="url(#glow)"/>
+  <!-- Degrau interno superior esquerdo -->
+  <path d="M85 70 L110 70 L110 85 L85 85 Z"
+        fill="url(#aGrad)" opacity="0.7"/>
+  <!-- Swoosh / traço diagonal cortando o A (efeito da logo) -->
+  <path d="M50 145 Q110 90 175 35" stroke="url(#aGrad)" stroke-width="6"
+        fill="none" stroke-linecap="round" opacity="0.5" filter="url(#glow)"/>
+
+  <!-- ── Chama no topo ── -->
+  <!-- Base da chama -->
+  <ellipse cx="120" cy="32" rx="9" ry="5" fill="#FF6D00" opacity="0.6"/>
+  <!-- Corpo da chama -->
+  <path d="M114 32 Q108 18 116 8 Q118 4 120 2 Q122 4 124 8 Q132 18 126 32 Z"
+        fill="url(#flameGrad)" filter="url(#flameGlow)"/>
+  <!-- Núcleo branco/quente da chama -->
+  <path d="M118 28 Q117 20 120 14 Q123 20 122 28 Z"
+        fill="#FFE0B2" opacity="0.8"/>
+
+  <!-- ── Texto ARISE ── -->
+  <!-- Letra A com flecha -->
+  <text x="14" y="210" font-family="Arial Black,sans-serif" font-size="42"
+        font-weight="900" fill="#EEF2FF" letter-spacing="1">ARISE</text>
+  <!-- Flecha dentro do A (substituindo o "I" com a figura humana) -->
+  <circle cx="107" cy="178" r="5" fill="#FF6D00"/>
+  <path d="M104 184 Q107 196 104 206 M104 206 L100 200 M104 206 L108 200"
+        stroke="#FF6D00" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Seta no A -->
+  <path d="M26 204 L34 196" stroke="#EEF2FF" stroke-width="3"
+        stroke-linecap="round"/>
+  <polygon points="34,196 28,194 30,200" fill="#EEF2FF"/>
+
+  <!-- ── Texto FIT ── -->
+  <text x="68" y="248" font-family="Arial Black,sans-serif" font-size="32"
+        font-weight="900" fill="#EEF2FF" letter-spacing="6">FIT</text>
+</svg>

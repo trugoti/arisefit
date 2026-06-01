@@ -1,0 +1,77 @@
+  <!-- ─── WELLNESS ────────────────────────────────────────────────────────────── -->
+  <div id="tab-wellness" class="tab-content hidden" style="display:flex;flex-direction:column;gap:1rem">
+    <div class="sl-card p-5">
+      <p class="cinzel font-bold text-white" style="font-size:1.05rem">
+        <i class="fas fa-heart-pulse mr-2" style="color:#1E88E5"></i>Wellness
+      </p>
+      <p style="font-size:.78rem;color:var(--text-muted);margin-top:.3rem">
+        Acompanhe transformação real: aderência, check-in corporal, recuperação e hábitos mínimos.
+      </p>
+    </div>
+
+    <div class="sl-card p-4">
+      <p class="sys-header mb-3">[ WELLNESS E ADERÊNCIA ]</p>
+      <div id="wellness-adherence" style="margin-bottom:.9rem">
+        <p style="color:var(--text-muted);font-size:.82rem"><i class="fas fa-spinner fa-spin mr-2"></i>Carregando aderência…</p>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr;gap:.65rem;margin-bottom:.9rem">
+        <details class="sl-card" open style="padding:.75rem;background:var(--bg-card2)">
+          <summary style="font-size:.78rem;color:#1E88E5;margin-bottom:.45rem;cursor:pointer;font-weight:600">Check-in semanal corporal</summary>
+          <div class="wellness-check-grid" style="margin-bottom:.45rem">
+            <input id="wc-weight" type="number" step="0.1" placeholder="Peso (kg)" style="background:#111118;border:1px solid var(--border);border-radius:8px;padding:.4rem;color:#EEF2FF;font-size:.78rem"/>
+            <input id="wc-waist" type="number" step="0.1" placeholder="Cintura (cm)" style="background:#111118;border:1px solid var(--border);border-radius:8px;padding:.4rem;color:#EEF2FF;font-size:.78rem"/>
+            <input id="wc-energy" type="number" min="1" max="10" placeholder="Energia 1-10" style="background:#111118;border:1px solid var(--border);border-radius:8px;padding:.4rem;color:#EEF2FF;font-size:.78rem"/>
+            <input id="wc-sleep" type="number" min="1" max="10" placeholder="Sono 1-10" style="background:#111118;border:1px solid var(--border);border-radius:8px;padding:.4rem;color:#EEF2FF;font-size:.78rem"/>
+          </div>
+          <div style="display:flex;gap:.35rem;flex-wrap:wrap;margin-bottom:.45rem">
+            <button class="chip-btn quick-fill" data-target="#wc-energy" data-value="7">Energia 7</button>
+            <button class="chip-btn quick-fill" data-target="#wc-sleep" data-value="7">Sono 7</button>
+          </div>
+          <textarea id="wc-notes" rows="2" placeholder="Notas rápidas..." style="width:100%;background:#111118;border:1px solid var(--border);border-radius:8px;padding:.45rem;color:#EEF2FF;font-size:.78rem;margin-bottom:.45rem"></textarea>
+          <button id="save-body-checkin-btn" class="btn-primary w-full" style="padding:.5rem .8rem;font-size:.78rem">Salvar check-in</button>
+        </details>
+        <div class="wellness-split-cols">
+          <details class="sl-card" open style="padding:.7rem;background:var(--bg-card2)">
+            <summary style="font-size:.78rem;color:#1E88E5;margin-bottom:.35rem;cursor:pointer;font-weight:600">Recuperação diária</summary>
+            <input id="wr-soreness" type="number" min="1" max="10" placeholder="Dor muscular 1-10" style="width:100%;background:#111118;border:1px solid var(--border);border-radius:8px;padding:.35rem;color:#EEF2FF;font-size:.75rem;margin-bottom:.35rem"/>
+            <input id="wr-readiness" type="number" min="1" max="10" placeholder="Prontidão 1-10" style="width:100%;background:#111118;border:1px solid var(--border);border-radius:8px;padding:.35rem;color:#EEF2FF;font-size:.75rem;margin-bottom:.35rem"/>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;margin-bottom:.35rem">
+              <button class="chip-btn quick-fill" data-target="#wr-soreness" data-value="5">Dor 5</button>
+              <button class="chip-btn quick-fill" data-target="#wr-readiness" data-value="7">Prontidão 7</button>
+            </div>
+            <select id="wr-pain-area" style="width:100%;background:#111118;border:1px solid var(--border);border-radius:8px;padding:.35rem;color:#EEF2FF;font-size:.75rem;margin-bottom:.35rem">
+              <option value="none">Sem dor articular</option>
+              <option value="shoulder">Ombro</option>
+              <option value="knee">Joelho</option>
+              <option value="back">Coluna</option>
+              <option value="other">Outra</option>
+            </select>
+            <button id="save-recovery-btn" class="btn-primary w-full" style="padding:.45rem .7rem;font-size:.74rem">Salvar recuperação</button>
+          </details>
+          <details class="sl-card" open style="padding:.7rem;background:var(--bg-card2)">
+            <summary style="font-size:.78rem;color:#1E88E5;margin-bottom:.35rem;cursor:pointer;font-weight:600">Hábitos do dia</summary>
+            <input id="wh-protein" type="number" min="0" max="500" placeholder="Proteína (g)" style="width:100%;background:#111118;border:1px solid var(--border);border-radius:8px;padding:.35rem;color:#EEF2FF;font-size:.75rem;margin-bottom:.35rem"/>
+            <input id="wh-water" type="number" min="0" max="10000" placeholder="Água (ml)" style="width:100%;background:#111118;border:1px solid var(--border);border-radius:8px;padding:.35rem;color:#EEF2FF;font-size:.75rem;margin-bottom:.35rem"/>
+            <input id="wh-hours" type="number" step="0.5" min="0" max="24" placeholder="Sono (h)" style="width:100%;background:#111118;border:1px solid var(--border);border-radius:8px;padding:.35rem;color:#EEF2FF;font-size:.75rem;margin-bottom:.35rem"/>
+            <input id="wh-steps" type="number" min="0" max="100000" placeholder="Passos" style="width:100%;background:#111118;border:1px solid var(--border);border-radius:8px;padding:.35rem;color:#EEF2FF;font-size:.75rem;margin-bottom:.35rem"/>
+            <div style="display:flex;gap:.35rem;flex-wrap:wrap;margin-bottom:.35rem">
+              <button class="chip-btn quick-fill" data-target="#wh-water" data-value="2000">Água 2L</button>
+              <button class="chip-btn quick-fill" data-target="#wh-protein" data-value="120">Prot. 120g</button>
+              <button class="chip-btn quick-fill" data-target="#wh-steps" data-value="8000">Passos 8k</button>
+            </div>
+            <button id="save-habits-btn" class="btn-primary w-full" style="padding:.45rem .7rem;font-size:.74rem">Salvar hábitos</button>
+          </details>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr;gap:.65rem">
+        <details class="sl-card" style="padding:.75rem;background:var(--bg-card2)">
+          <summary style="font-size:.78rem;color:#1E88E5;margin-bottom:.35rem;cursor:pointer;font-weight:600">Histórico de check-ins</summary>
+          <div id="wellness-checkins"></div>
+        </details>
+        <details class="sl-card" style="padding:.75rem;background:var(--bg-card2)">
+          <summary style="font-size:.78rem;color:#1E88E5;margin-bottom:.35rem;cursor:pointer;font-weight:600">Progressão técnica por variação</summary>
+          <div id="wellness-progression"></div>
+        </details>
+      </div>
+    </div>
+  </div>

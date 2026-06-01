@@ -1,0 +1,24 @@
+{
+  "name": "Arise Fit – Sistema do Caçador",
+  "short_name": "Arise Fit",
+  "description": "Treine como um Caçador com consistência. Evolua com técnica. ARISE.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0A0F",
+  "theme_color": "#1E88E5",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/static/logo-arise.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/static/logo-arise.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+  <!-- ─── STATUS (Dashboard) ──────────────────────────────────────────────── -->
+  <div id="tab-dashboard" class="tab-content" style="display:flex;flex-direction:column;gap:1rem">
+
+    <!-- Rank + XP -->
+    <div class="sl-card p-5">
+      <p class="sys-header mb-3">[ STATUS DO CAÇADOR ]</p>
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:1rem">
+        <div>
+          <p style="color:var(--text-muted);font-size:.7rem;margin-bottom:.25rem">Rank Atual</p>
+          <h2 id="dashboard-rank" class="cinzel text-4xl font-black">—</h2>
+        </div>
+        <div style="text-align:right">
+          <p style="color:var(--text-muted);font-size:.7rem;margin-bottom:.25rem">Pontos de Experiência</p>
+          <p id="dashboard-xp" class="cinzel text-4xl font-black" style="color:#1E88E5">0</p>
+        </div>
+      </div>
+      <div style="display:flex;justify-content:space-between;font-size:.7rem;margin-bottom:.4rem" >
+        <span style="color:var(--text-muted)" id="xp-current">0 XP</span>
+        <span style="color:var(--text-muted)" id="xp-next"></span>
+      </div>
+      <div style="height:12px;background:var(--bg-card2);border-radius:6px;overflow:hidden;border:1px solid var(--border)">
+        <div id="xp-bar" style="height:100%;border-radius:6px;transition:width .7s ease" class="rank-bar-E-Rank w-0"></div>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem">
+      <div class="sl-card p-4 text-center">
+        <p style="font-size:1.5rem;margin-bottom:.25rem">💎</p>
+        <p id="stat-mana" class="cinzel text-xl font-bold" style="color:#F59E0B">0</p>
+        <p style="color:var(--text-muted);font-size:.65rem;margin-top:.2rem">Cristais</p>
+      </div>
+      <div class="sl-card p-4 text-center">
+        <p style="font-size:1.5rem;margin-bottom:.25rem">🔥</p>
+        <p id="stat-streak" class="cinzel text-xl font-bold" style="color:#F97316">0</p>
+        <p style="color:var(--text-muted);font-size:.65rem;margin-top:.2rem">Dias seguidos</p>
+      </div>
+      <div class="sl-card p-4 text-center">
+        <p style="font-size:1.5rem;margin-bottom:.25rem">⚔️</p>
+        <p id="stat-sets" class="cinzel text-xl font-bold" style="color:#4ADE80">0</p>
+        <p style="color:var(--text-muted);font-size:.65rem;margin-top:.2rem">Séries totais</p>
+      </div>
+    </div>
+
+    <div class="sl-card p-4">
+      <p class="sys-header mb-3">[ FOCO DE HOJE ]</p>
+      <p id="today-priority-title" class="cinzel font-bold text-white" style="font-size:1.05rem">Preparando plano do dia...</p>
+      <p id="today-priority-desc" style="font-size:.8rem;color:var(--text-muted);margin-top:.3rem"></p>
+      <button id="today-primary-cta" class="btn-primary w-full" style="margin-top:.7rem">Carregando…</button>
+    </div>
+
+    <!-- Wellness mini summary -->
+    <div class="sl-card p-4">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:.75rem;margin-bottom:.55rem">
+        <p class="sys-header">[ RESUMO WELLNESS ]</p>
+        <button id="open-wellness-tab-btn"
+                style="font-size:.72rem;color:#1E88E5;border:1px solid #1565C0;background:rgba(30,136,229,.08);border-radius:8px;padding:.3rem .55rem;cursor:pointer">
+          Abrir Wellness
+        </button>
+      </div>
+      <div id="wellness-mini-adherence">
+        <p style="color:var(--text-muted);font-size:.82rem"><i class="fas fa-spinner fa-spin mr-2"></i>Carregando resumo…</p>
+      </div>
+      <p id="wellness-mini-note" style="color:#556080;font-size:.75rem;margin-top:.55rem"></p>
+    </div>
+
+    <!-- Dungeon de Hoje -->
+    <div class="sl-card overflow-hidden">
+      <div style="padding:1.25rem 1.25rem .75rem;display:flex;align-items:center;justify-content:space-between">
+        <div>
+          <p class="sys-header">[ TREINO DE HOJE ]</p>
+          <p style="font-size:.68rem;color:var(--text-muted);margin-top:.15rem">No app chamamos “dungeon” ao treino guiado do dia.</p>
+          <h3 id="today-day-label" class="cinzel font-bold text-white mt-1">—</h3>
+        </div>
+        <button id="regen-plan-btn" title="Regenerar"
+                style="width:32px;height:32px;background:var(--bg-card2);border:1px solid var(--border);border-radius:8px;color:var(--text-muted);cursor:pointer;display:flex;align-items:center;justify-content:center">
+          <i class="fas fa-rotate-right" style="font-size:.7rem"></i>
+        </button>
+      </div>
+
+      <div id="today-no-assess" class="hidden" style="padding:0 1.25rem 1.25rem">
+        <div style="background:rgba(30,136,229,.08);border:1px solid #1565C0;border-radius:12px;padding:1rem;text-align:center">
+          <p style="color:#60A5FA;font-weight:600;margin-bottom:.25rem">Faça o Teste de Despertar</p>
+          <p style="color:var(--text-muted);font-size:.8rem;margin-bottom:.75rem">O Sistema gerará seu plano personalizado.</p>
+          <button id="open-assess-btn" class="btn-primary text-sm" style="padding:.5rem 1.25rem">
+            Iniciar Teste ⚡
+          </button>
+        </div>
+      </div>
+
+      <div id="today-rest" class="hidden" style="padding:0 1.25rem 1.25rem">
+        <div style="display:flex;gap:.75rem;background:var(--bg-card2);border:1px solid var(--border);border-radius:12px;padding:1rem;align-items:center">
+          <span style="font-size:2rem">🛌</span>
+          <div>
+            <p style="font-weight:600;color:var(--text)">Dia de Recuperação</p>
+            <p style="font-size:.8rem;color:var(--text-muted)">Descanse para a próxima dungeon.</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="today-exercises" class="hidden" style="padding:0 1.25rem 1rem">
+        <div id="today-ex-list" style="display:flex;flex-direction:column;gap:.5rem;margin-bottom:.75rem"></div>
+        <p style="font-size:.72rem;color:var(--text-muted);text-align:center;margin-bottom:.55rem;line-height:1.4">
+          O app guia exercício a exercício. É só tocar nos botões verde e azul quando pedir.
+        </p>
+        <button type="button" id="start-today-btn" class="btn-primary w-full">
+          <i class="fas fa-play mr-2"></i>Começar treino de hoje
+        </button>
+      </div>
+
+      <!-- Mini calendar -->
+      <div style="padding:.75rem 1.25rem 1.25rem">
+        <p class="sys-header mb-2">SEMANA</p>
+        <div id="week-calendar" style="display:grid;grid-template-columns:repeat(7,1fr);gap:4px"></div>
+      </div>
+    </div>
+
+    <!-- Atalhos: detalhes em páginas dedicadas -->
+    <div class="sl-card p-4">
+      <p class="sys-header mb-2">[ EXPLORAR ]</p>
+      <p style="font-size:.75rem;color:var(--text-muted);margin-bottom:.65rem">
+        Calendário, recordes, histórico e análise com IA — sem rolagem infinita aqui no Início.
+      </p>
+      <div style="display:flex;flex-direction:column;gap:.45rem">
+        <button type="button" class="sheet-row" style="margin-bottom:0" data-go-tab="activity">
+          <i class="fas fa-calendar-days"></i><span>Atividade, recordes e histórico</span>
+        </button>
+        <button type="button" class="sheet-row" style="margin-bottom:0" data-go-tab="oracle">
+          <i class="fas fa-wand-magic-sparkles"></i><span>Oráculo do Sistema (IA)</span>
+        </button>
+      </div>
+    </div>
+  </div>

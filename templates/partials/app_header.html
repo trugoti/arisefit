@@ -1,0 +1,52 @@
+<!-- ═══ HEADER (fixo — estilo app nativo) ═════════════════════════════════════ -->
+<header id="app-top-bar" class="app-top-bar">
+  <div class="app-top-bar-inner max-w-2xl mx-auto px-2 sm:px-4 flex items-center justify-between gap-2">
+    <button type="button" id="nav-menu-btn" class="nav-icon-btn hidden" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-drawer-panel">
+      <i class="fas fa-bars" aria-hidden="true"></i>
+    </button>
+    <div class="flex items-center justify-center flex-1 min-w-0 py-1">
+      <img src="/static/logo-arise.png" alt="Arise Fit"
+           style="height:32px;width:auto;max-height:36px;
+                  filter:drop-shadow(0 0 2px rgba(255,255,255,.8)) drop-shadow(0 0 8px rgba(30,136,229,.5))"/>
+    </div>
+    <div class="flex items-center gap-1.5 sm:gap-3 flex-shrink-0">
+      <div class="flex items-center gap-0.5 text-xs sm:text-sm font-bold" style="color:#F59E0B" title="Cristais">
+        <span>💎</span><span id="mana-count">0</span>
+      </div>
+      <div id="rank-badge" class="px-2 sm:px-3 py-1 rounded-full ar-tw-text-10 font-bold cinzel ar-tw-max-rank truncate"
+           style="background:var(--bg-card2);border:1px solid var(--border)">—</div>
+    </div>
+  </div>
+</header>
+
+<!-- Menu sanduíche (mesmos destinos da navegação principal) -->
+<div id="nav-drawer" class="nav-drawer" aria-hidden="true">
+  <div class="nav-drawer-backdrop" id="nav-drawer-backdrop"></div>
+  <nav id="nav-drawer-panel" class="nav-drawer-panel" aria-label="Menu principal">
+    <div class="nav-drawer-head">
+      <span class="cinzel font-bold text-white tracking-wide">Navegar</span>
+      <button type="button" id="nav-drawer-close" class="nav-icon-btn" style="width:40px;height:40px;font-size:1rem" aria-label="Fechar menu">
+        <i class="fas fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+    <button type="button" class="nav-drawer-item" data-go-tab="dashboard"><i class="fas fa-house"></i>Início / Status</button>
+    <button type="button" class="nav-drawer-item" data-go-tab="workout"><i class="fas fa-dumbbell"></i>Treino (escolher ou ver ajuda)</button>
+    <button type="button" class="nav-drawer-item" data-go-tab="missions"><i class="fas fa-scroll"></i>Missões e conquistas</button>
+    <button type="button" class="nav-drawer-item" data-go-tab="wellness"><i class="fas fa-heart-pulse"></i>Wellness</button>
+    <button type="button" class="nav-drawer-item" data-go-tab="activity"><i class="fas fa-chart-line"></i>Atividade e recordes</button>
+    <button type="button" class="nav-drawer-item" data-go-tab="oracle"><i class="fas fa-wand-magic-sparkles"></i>Oráculo (IA)</button>
+    <button type="button" class="nav-drawer-item" data-go-tab="ranking"><i class="fas fa-trophy"></i>Ranking global</button>
+    <button type="button" class="nav-drawer-item" data-go-tab="guide"><i class="fas fa-book"></i>Manual do Caçador</button>
+    <hr class="sl-divider" style="margin:0.75rem 0;border-color:var(--border)"/>
+    <button type="button" class="nav-drawer-item" id="nav-app-update-btn" style="border-color:rgba(30,136,229,.35);background:rgba(30,136,229,.08)">
+      <i class="fas fa-rotate"></i><span>Atualizar aplicativo</span>
+    </button>
+    <p id="nav-update-hint" class="hidden text-center text-xs px-1" style="color:var(--text-muted);margin-top:-0.25rem">Nova versão disponível — toque acima.</p>
+    <button type="button" class="nav-drawer-item" id="nav-clear-cache-btn" style="border-color:rgba(245,158,11,.25);background:rgba(245,158,11,.06)">
+      <i class="fas fa-broom"></i><span>Limpar todo o cache</span>
+    </button>
+    <p class="text-center text-xs px-1" style="color:var(--text-muted);margin-top:-0.35rem;line-height:1.35">
+      Ficheiros do site, sessão do separador e cache da IA. Mantém o login.
+    </p>
+  </nav>
+</div>

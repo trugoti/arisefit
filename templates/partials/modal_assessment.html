@@ -1,0 +1,63 @@
+<!-- ═══ ASSESSMENT MODAL (Teste de Despertar) ════════════════════════════════ -->
+<!-- z-index acima da bottom nav (45); overlay com scroll para teclado/mobile e listas longas -->
+<div id="assessment-modal"
+     data-modal-display="block"
+     class="hidden fixed inset-0 ar-tw-z-assess overflow-y-auto ar-tw-overscroll-contain"
+     style="background:rgba(0,0,0,.92);-webkit-overflow-scrolling:touch">
+  <div class="flex w-full ar-tw-min-h-dvh flex-col items-center justify-center px-4 py-8 box-border">
+    <div class="sl-card w-full max-w-md flex-shrink-0" style="max-width:100%">
+
+    <!-- Progress -->
+    <div style="height:3px;background:var(--bg-card2)">
+      <div id="assess-progress" style="height:100%;background:linear-gradient(90deg,#1E88E5,#7B1FA2);transition:width .4s" class="w-0"></div>
+    </div>
+
+    <!-- Form -->
+    <div id="assess-form" class="p-6">
+      <div class="flex justify-between items-center mb-5">
+        <p id="assess-step-label" class="sys-header">ETAPA 1 DE 5</p>
+        <span style="color:#F97316">🔥</span>
+      </div>
+      <h3 id="assess-question" class="text-lg font-bold text-white mb-5"></h3>
+      <div id="assess-options" style="display:flex;flex-direction:column;gap:.6rem"></div>
+      <div style="display:flex;gap:.75rem;margin-top:1.5rem">
+        <button id="assess-back" class="hidden px-5 py-2.5 text-sm rounded-xl"
+                style="border:1px solid var(--border);color:var(--text-muted)">← Voltar</button>
+        <button id="assess-next" class="btn-primary flex-1 opacity-40 cursor-not-allowed" disabled>
+          Próximo →
+        </button>
+      </div>
+    </div>
+
+    <!-- Loading -->
+    <div id="assess-loading" class="hidden p-10 text-center">
+      <img src="/static/logo-arise.png" alt="Arise Fit"
+           style="width:80px;height:auto;display:block;margin:0 auto .75rem;
+                  filter:drop-shadow(0 0 2px rgba(255,255,255,.7)) drop-shadow(0 0 10px rgba(30,136,229,.5))"/>
+      <p class="sys-header mb-5">ANALISANDO ATRIBUTOS…</p>
+      <p class="text-sm mb-6" style="color:var(--text-muted)">IA gerando seu plano progressivo e seguro</p>
+      <div style="height:4px;background:var(--bg-card2);border-radius:4px;overflow:hidden">
+        <div style="height:100%;width:70%;background:linear-gradient(90deg,#1E88E5,#7B1FA2);border-radius:4px" class="animate-pulse"></div>
+      </div>
+    </div>
+
+    <!-- Result -->
+    <div id="assess-result" class="hidden p-8 text-center">
+      <p class="sys-header mb-2">[ DESPERTAR CONFIRMADO ]</p>
+      <p class="text-5xl mb-3">⚡</p>
+      <p class="text-sm mb-1" style="color:var(--text-muted)">Rank Inicial Detectado</p>
+      <h2 id="assess-rank-name" class="cinzel text-4xl font-black mb-4">E-Rank</h2>
+      <p id="assess-message" class="text-sm leading-relaxed mb-5 px-2" style="color:var(--text-muted)"></p>
+
+      <div style="background:var(--bg-card2);border:1px solid var(--border);border-radius:12px;padding:1rem;margin-bottom:1.5rem;text-align:left">
+        <p class="sys-header mb-3">DUNGEON DA SEMANA</p>
+        <div id="assess-plan-preview" style="display:flex;flex-direction:column;gap:.5rem"></div>
+      </div>
+
+      <button id="assess-start-btn" class="btn-primary w-full text-lg">
+        ARISE ⚡
+      </button>
+    </div>
+    </div>
+  </div>
+</div>

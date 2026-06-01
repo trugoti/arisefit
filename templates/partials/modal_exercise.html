@@ -1,0 +1,18 @@
+<!-- ═══ EXERCISE INFO MODAL ══════════════════════════════════════════════════ -->
+<div id="ex-info-modal" class="hidden fixed inset-0 z-50 flex items-end justify-center p-3"
+     style="background:rgba(0,0,0,.75)">
+  <div class="sl-card w-full max-w-md" style="border-radius:20px;max-height:82vh;overflow-y:auto;padding:1.4rem 1.5rem 1.75rem">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:1.1rem">
+      <div>
+        <p id="ex-info-name" class="cinzel font-bold text-white" style="font-size:1rem"></p>
+        <p id="ex-info-var" style="color:#60A5FA;font-size:.82rem;margin-top:.2rem"></p>
+        <p id="ex-info-muscles" style="color:#556080;font-size:.7rem;margin-top:.25rem"></p>
+      </div>
+      <button id="close-ex-info"
+              style="width:32px;height:32px;border-radius:8px;background:var(--bg-card2);
+                     border:1px solid var(--border);color:var(--text-muted);cursor:pointer;
+                     display:flex;align-items:center;justify-content:center;flex-shrink:0">✕</button>
+    </div>
+    <div id="ex-info-body"></div>
+  </div>
+</div>

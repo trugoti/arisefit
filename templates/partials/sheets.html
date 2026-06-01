@@ -1,0 +1,49 @@
+<!-- Folha: Mais (Ranking + Guia) -->
+<div id="more-sheet" class="hidden fixed inset-0 ar-tw-z-sheet" style="pointer-events:auto">
+  <div class="app-sheet-backdrop" data-close-sheet="more"></div>
+  <div class="app-sheet-panel">
+    <div class="sheet-handle"></div>
+    <p class="sys-header mb-3">MAIS</p>
+    <button type="button" class="sheet-row" data-sheet-go="activity"><i class="fas fa-chart-line"></i>Atividade e recordes</button>
+    <button type="button" class="sheet-row" data-sheet-go="oracle"><i class="fas fa-wand-magic-sparkles"></i>Oráculo (IA)</button>
+    <button type="button" class="sheet-row" data-sheet-go="ranking"><i class="fas fa-trophy"></i>Ranking global</button>
+    <button type="button" class="sheet-row" data-sheet-go="guide"><i class="fas fa-book"></i>Manual do Caçador</button>
+    <button type="button" class="sheet-row" style="color:var(--text-muted);font-weight:500" data-close-sheet="more">Fechar</button>
+  </div>
+</div>
+
+<!-- Folha: Ações rápidas -->
+<div id="quick-sheet" class="hidden fixed inset-0 ar-tw-z-sheet">
+  <div class="app-sheet-backdrop" data-close-sheet="quick"></div>
+  <div class="app-sheet-panel">
+    <div class="sheet-handle"></div>
+    <p class="sys-header mb-2">AÇÕES RÁPIDAS</p>
+    <p style="font-size:.75rem;color:var(--text-muted);margin-bottom:.75rem">Atalhos para manter constância no dia.</p>
+
+    <button type="button" class="sheet-row" id="quick-start-today"><i class="fas fa-play"></i>Iniciar treino de hoje</button>
+    <button type="button" class="sheet-row" id="quick-open-wellness"><i class="fas fa-heart-pulse"></i>Abrir Wellness completo</button>
+
+    <p class="sys-header mt-3 mb-2">RECUPERAÇÃO (HOJE)</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:.4rem;margin-bottom:.4rem">
+      <input id="qs-soreness" type="number" min="1" max="10" placeholder="Dor muscular" style="background:#111118;border:1px solid var(--border);border-radius:8px;padding:.45rem;color:#EEF2FF;font-size:.78rem"/>
+      <input id="qs-readiness" type="number" min="1" max="10" placeholder="Prontidão" style="background:#111118;border:1px solid var(--border);border-radius:8px;padding:.45rem;color:#EEF2FF;font-size:.78rem"/>
+    </div>
+    <select id="qs-pain" style="width:100%;background:#111118;border:1px solid var(--border);border-radius:8px;padding:.4rem;color:#EEF2FF;font-size:.78rem;margin-bottom:.5rem">
+      <option value="none">Sem dor articular</option>
+      <option value="shoulder">Ombro</option>
+      <option value="knee">Joelho</option>
+      <option value="back">Coluna</option>
+      <option value="other">Outra</option>
+    </select>
+    <button type="button" class="btn-primary w-full" style="padding:.55rem;font-size:.8rem;margin-bottom:.75rem" id="qs-save-recovery">Salvar recuperação</button>
+
+    <p class="sys-header mb-2">HÁBITOS (HOJE)</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:.4rem;margin-bottom:.4rem">
+      <input id="qs-protein" type="number" min="0" placeholder="Proteína (g)" style="background:#111118;border:1px solid var(--border);border-radius:8px;padding:.45rem;color:#EEF2FF;font-size:.78rem"/>
+      <input id="qs-water" type="number" min="0" placeholder="Água (ml)" style="background:#111118;border:1px solid var(--border);border-radius:8px;padding:.45rem;color:#EEF2FF;font-size:.78rem"/>
+    </div>
+    <button type="button" class="btn-primary w-full" style="padding:.55rem;font-size:.8rem;margin-bottom:.5rem" id="qs-save-habits">Salvar hábitos</button>
+
+    <button type="button" class="sheet-row" style="color:var(--text-muted);font-weight:500" data-close-sheet="quick">Fechar</button>
+  </div>
+</div>
